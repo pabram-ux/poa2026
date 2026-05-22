@@ -1,0 +1,6 @@
+{
+  "name": "POA 2026 San Borja",
+  "description": "Plan Operativo Anual (POA) 2026 del Gobierno Autónomo Municipal de San Borja con seguimiento territorial e indicadores interactivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
